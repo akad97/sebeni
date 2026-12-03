@@ -1,4 +1,4 @@
-# Sebeni: self-aware morphotactics generation for extremely low-resource languages
+# Sebeni: self-aware morphotactic generation for extremely low-resource languages
 
 <p align="center">
   <img src="logo_rm.jpeg" alt="RobotsMali" width="220"/>
